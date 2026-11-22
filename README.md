@@ -72,9 +72,8 @@ You can visit our YouTube video [here](https://www.youtube.com/watch?v=s3G3MzrdD
 - To request `license key`, please contact us:</br>
 🧙`Email:` contact@kby-ai.com</br>
 🧙`Telegram:` [@kbyaisupport](https://t.me/kbyaisupport)</br>
-🧙`WhatsApp:` [+13348402323](https://wa.me/+13348402323)</br>
-🧙`Discord:` [KBY-AI](https://discord.gg/6wm383re2s)</br>
-🧙`Teams:` [KBY-AI](https://teams.live.com/l/invite/FBAYGB1-IlXkuQM3AY)</br>
+🧙`WhatsApp:` [+1 (334) 840-2323](https://wa.me/+13348402323)</br>
+🧙`Discord:` [KBY-AI Community](https://discord.gg/dRQgmnEDR)</br>
 
 ## How To Run
 ### 1. Flutter Setup
